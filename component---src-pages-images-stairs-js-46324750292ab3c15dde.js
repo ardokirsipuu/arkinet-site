@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkarkinetgat=self.webpackChunkarkinetgat||[]).push([[793],{6766:function(t,a,e){e.r(a);var r=e(7294),n=e(7782),i=e(2146);a.default=function(t){var a=t.data,e=(0,n.useTranslation)().t;return r.createElement(i.Z,{data:a,title:e("portfolio.title")+" > "+e("portfolio.stairs")})}}}]);
+//# sourceMappingURL=component---src-pages-images-stairs-js-46324750292ab3c15dde.js.map

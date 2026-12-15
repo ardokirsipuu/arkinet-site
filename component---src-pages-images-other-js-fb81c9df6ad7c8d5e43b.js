@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkarkinetgat=self.webpackChunkarkinetgat||[]).push([[238],{8860:function(t,e,a){a.r(e);var r=a(7294),n=a(7782),i=a(2146);e.default=function(t){var e=t.data,a=(0,n.useTranslation)().t;return r.createElement(i.Z,{data:e,title:a("portfolio.title")+" > "+a("portfolio.other")})}}}]);
+//# sourceMappingURL=component---src-pages-images-other-js-fb81c9df6ad7c8d5e43b.js.map

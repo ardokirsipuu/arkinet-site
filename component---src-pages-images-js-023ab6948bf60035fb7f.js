@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkarkinetgat=self.webpackChunkarkinetgat||[]).push([[682],{7214:function(t,a,e){e.r(a);var n=e(7294),r=e(7782),i=e(2146);a.default=function(t){var a=t.data,e=(0,r.useTranslation)().t;return n.createElement(i.Z,{data:a,title:e("portfolio.title")})}}}]);
+//# sourceMappingURL=component---src-pages-images-js-023ab6948bf60035fb7f.js.map
